@@ -9,7 +9,7 @@ drv=dbDriver("PostgreSQL")
 
 # create a connection to the postgres database
 con <- dbConnect(drv, dbname = "epimed_prod",
-                 host = "epidata", port = 5432,
+                 host = "epimed-db.imag.fr", port = 5432,
                  user = "*", password = "*")
 
 # load data
