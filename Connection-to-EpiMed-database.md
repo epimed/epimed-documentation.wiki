@@ -1,0 +1,28 @@
+  * **host**: epimed-db.imag.fr
+  * **gate**: 5432
+  * **database**: epimed_prod
+  * **schema**: epimed_prod
+  * **login**: your personal login
+  * **password**: your personal password
+
+Your password can be changed at all times with the following command:
+`ALTER USER "your_login" WITH PASSWORD 'your_new_password';`
+
+
+==== Connection with PgAdmin ====
+
+To easily display data in the database, it can be useful to install ''pgAdmin'' tool ([[http://www.pgadmin.org/]]). 
+
+After installation, you need to create a new connection with your own login and password:
+{{ :doc:pg_admin_1.jpg?direct&300 }}
+
+When connected, browse through the following items: 
+Servers -> Epimed database -> Databases -> epimed_prod -> Schemas -> epimed_prod -> Tables
+{{ :doc:pg_admin_2.jpg?direct&600 |}}
+
+==== Connection with R ====
+
+  * [[doc:db_query_with_r|Database query with R script]]
+
+==== Database model ====
+  * [[:db|Database model]]
