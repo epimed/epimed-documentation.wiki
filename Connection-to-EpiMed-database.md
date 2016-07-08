@@ -15,7 +15,7 @@ Your password can be changed at all times with the following command:
 To easily display data in the database, it can be useful to install ''pgAdmin'' tool ([[http://www.pgadmin.org/]]). 
 
 After installation, you need to create a new connection with your own login and password:
-![](epimed-documentation/wiki/images/pg_admin_1.jpg)
+![](https://github.com/epimed/epimed-documentation/wiki/images/pg_admin_1.jpg)
 
 When connected, browse through the following items: 
 Servers -> Epimed database -> Databases -> epimed_prod -> Schemas -> epimed_prod -> Tables
