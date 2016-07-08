@@ -1,4 +1,4 @@
-### Documentation of EpiMed
+### EpiMed documentation
 
 * [How to connect to Epimed database](https://github.com/epimed/epimed-documentation/wiki/Connection-to-EpiMed-database)
 * [[Database query with R script]]
