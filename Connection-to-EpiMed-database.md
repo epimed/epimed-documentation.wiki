@@ -19,7 +19,7 @@ After installation, you need to create a new connection with your own login and 
 
 When connected, browse through the following items: 
 Servers -> Epimed database -> Databases -> epimed_prod -> Schemas -> epimed_prod -> Tables
-<img src="https://raw.githubusercontent.com/epimed/epimed-documentation/master/wiki/images/pg_admin_2.jpg width="500">
+<img src="https://raw.githubusercontent.com/epimed/epimed-documentation/master/wiki/images/pg_admin_2.jpg" width="500">
 
 ==== Connection with R ====
 
