@@ -1,6 +1,6 @@
 Read data from the database
 
-`
+```r
 # install.packages("RPostgreSQL")
 require("RPostgreSQL")
 
@@ -19,4 +19,4 @@ data = dbGetQuery(con, query)
 # close the connection
 dbDisconnect(con)
 dbUnloadDriver(drv)
-`
+```
