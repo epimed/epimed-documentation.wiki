@@ -6,8 +6,9 @@
   * **password**: your personal password
 
 Your password can be changed at all times with the following command:
-
-`ALTER USER "your_login" WITH PASSWORD 'your_new_password';`
+```sql
+ALTER USER "your_login" WITH PASSWORD 'your_new_password';
+```
 
 
 ### Connection with PgAdmin
