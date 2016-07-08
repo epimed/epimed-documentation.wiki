@@ -21,9 +21,6 @@ When connected, browse through the following items:
 Servers -> Epimed database -> Databases -> epimed_prod -> Schemas -> epimed_prod -> Tables
 <a href="https://raw.githubusercontent.com/epimed/epimed-documentation/master/wiki/images/pg_admin_2.jpg"><img src="https://raw.githubusercontent.com/epimed/epimed-documentation/master/wiki/images/pg_admin_2.jpg" width="500"></a>
 
-==== Connection with R ====
+### Connection with R
 
   * [[doc:db_query_with_r|Database query with R script]]
-
-==== Database model ====
-  * [[:db|Database model]]
