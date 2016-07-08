@@ -23,5 +23,4 @@ Servers -> Epimed database -> Databases -> epimed_prod -> Schemas -> epimed_prod
 <a href="https://raw.githubusercontent.com/epimed/epimed-documentation/master/wiki/images/pg_admin_2.jpg"><img src="https://raw.githubusercontent.com/epimed/epimed-documentation/master/wiki/images/pg_admin_2.jpg" width="500"></a>
 
 ### Connection with R
-
-  * [[doc:db_query_with_r|Database query with R script]]
+* [Database query with R script](https://github.com/epimed/epimed-documentation/wiki/Database-query-with-R-script)
